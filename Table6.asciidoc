@@ -1,0 +1,5 @@
+Engineering exploration
+Assignment 2
+|Slno|Name|Branch|Hobbies|Address|Phoneno|Image|
+|----|----|------|-------|-------|-------|-----|
+|1|Shreya Akkennavar|E&E|Singing, drawing|Plotno 376 shreyassu building HDK layout belagavi|7337849190|
